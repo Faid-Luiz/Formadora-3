@@ -1,15 +1,25 @@
-import { initializeApp } from 'firebase/app';
-import { getFirestore } from 'firebase/firestore';
+import { initializeApp, FirebaseApp } from "firebase/app";
+import { getFirestore, Firestore } from "firebase/firestore";
 
-const firebaseConfig = {
-  apiKey: 'SUA_API_KEY',
-  authDomain: 'SEU_AUTH_DOMAIN',
-  projectId: 'SEU_PROJECT_ID',
-  storageBucket: 'SEU_STORAGE_BUCKET',
-  messagingSenderId: 'SEU_MESSAGING_SENDER_ID',
-  appId: 'SEU_APP_ID',
+interface FirebaseConfigType {
+  apiKey: string;
+  authDomain: string;
+  projectId: string;
+  storageBucket: string;
+  messagingSenderId: string;
+  appId: string;
+  measurementId?: string;
+}
+
+const firebaseConfig: FirebaseConfigType = {
+  apiKey: "AIzaSyAlj93z8wPpb3A4zA9JE9UIUUzX_8qC2wU",
+  authDomain: "formadora-3-fd4b3.firebaseapp.com",
+  projectId: "formadora-3-fd4b3",
+  storageBucket: "formadora-3-fd4b3.firebasestorage.app",
+  messagingSenderId: "938755975595",
+  appId: "1:938755975595:web:24f7d508712e0831de0aee",
+  measurementId: "G-V860RE90P4"
 };
 
-const app = initializeApp(firebaseConfig);
-
-export const db = getFirestore(app);
+const app: FirebaseApp = initializeApp(firebaseConfig);
+export const db: Firestore = getFirestore(app);
